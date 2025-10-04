@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Sister</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 30px;
+            padding: 60px 40px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            animation: fadeIn 1s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            font-size: 3em;
+            color: #764ba2;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+            animation: slideIn 1s ease-out 0.3s both;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .subtitle {
+            font-size: 1.3em;
+            color: #667eea;
+            margin-bottom: 40px;
+            font-style: italic;
+        }
+
+        .verse-section {
+            margin: 40px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            border-radius: 20px;
+            border-left: 5px solid #764ba2;
+            animation: fadeIn 1s ease-in 0.6s both;
+        }
+
+        .verse-image {
+            width: 100%;
+            max-width: 500px;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 15px;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .verse-image:hover {
+            transform: scale(1.05);
+        }
+
+        .verse-text {
+            font-size: 1.2em;
+            color: #333;
+            line-height: 1.8;
+            font-style: italic;
+            margin-top: 15px;
+        }
+
+        .verse-reference {
+            font-size: 1em;
+            color: #667eea;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .wishes {
+            margin: 40px 0;
+            padding: 30px;
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 20px;
+            animation: fadeIn 1s ease-in 0.9s both;
+        }
+
+        .wishes p {
+            font-size: 1.2em;
+            color: #333;
+            line-height: 1.8;
+            margin-bottom: 15px;
+        }
+
+        .button-container {
+            margin-top: 50px;
+            animation: fadeIn 1s ease-in 1.2s both;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+
+        .memories-btn {
+            display: inline-block;
+            padding: 18px 40px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-decoration: none;
+            font-size: 1.2em;
+            border-radius: 50px;
+            box-shadow: 0 10px 30px rgba(118, 75, 162, 0.4);
+            transition: all 0.3s ease;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .memories-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(118, 75, 162, 0.6);
+        }
+
+        .hearts {
+            font-size: 2em;
+            color: #ff6b9d;
+            margin: 20px 0;
+        }
+
+        @media (max-width: 768px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 40px 25px;
+                border-radius: 20px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .subtitle {
+                font-size: 1.1em;
+            }
+
+            .verse-section {
+                padding: 20px;
+            }
+
+            .verse-image {
+                height: 200px;
+            }
+
+            .verse-text {
+                font-size: 1em;
+            }
+
+            .wishes {
+                padding: 20px;
+            }
+
+            .wishes p {
+                font-size: 1em;
+            }
+
+            .button-container {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .memories-btn {
+                padding: 15px 35px;
+                font-size: 1.1em;
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.6em;
+            }
+
+            .subtitle {
+                font-size: 1em;
+            }
+
+            .verse-section {
+                padding: 15px;
+                margin: 30px 0;
+            }
+
+            .verse-image {
+                height: 180px;
+            }
+
+            .verse-text {
+                font-size: 0.95em;
+            }
+
+            .verse-reference {
+                font-size: 0.9em;
+            }
+
+            .wishes p {
+                font-size: 0.95em;
+            }
+
+            .memories-btn {
+                padding: 12px 30px;
+                font-size: 1em;
+            }
+
+            .hearts {
+                font-size: 1.5em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Happy Birthday, Sister! 🎂</h1>
+        <p class="subtitle">May God's blessings shine upon you today and always</p>
+        
+        <div class="hearts">💝 ✨ 🙏 ✨ 💝</div>
+
+        <!-- First Verse -->
+        <div class="verse-section">
+            <img src="https://images.unsplash.com/photo-1490730141103-6cac27aaab94?w=800&q=80" alt="Beautiful nature scene" class="verse-image">
+            <p class="verse-text">
+                "For I know the plans I have for you, declares the Lord, plans to prosper you and not to harm you, plans to give you hope and a future."
+            </p>
+            <p class="verse-reference">— Jeremiah 29:11</p>
+        </div>
+
+        <!-- Second Verse -->
+        <div class="verse-section">
+            <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=800&q=80" alt="Peaceful sunset" class="verse-image">
+            <p class="verse-text">
+                "The Lord bless you and keep you; the Lord make his face shine on you and be gracious to you; the Lord turn his face toward you and give you peace."
+            </p>
+            <p class="verse-reference">— Numbers 6:24-26</p>
+        </div>
+
+        <!-- Birthday Wishes -->
+        <div class="wishes">
+            <p>
+                Dear Sister, on this special day, I thank God for the blessing you are in my life. Your faith, kindness, and beautiful spirit inspire everyone around you.
+            </p>
+            <p>
+                May this year bring you closer to your dreams, fill your heart with joy, and surround you with love. May God's grace guide your path and His light illuminate your way.
+            </p>
+            <p>
+                You are loved, cherished, and celebrated today and always. Happy Birthday! 🎉
+            </p>
+        </div>
+
+        <!-- Buttons to Timeline and Memories -->
+        <div class="button-container">
+            <a href="timeline.html" class="memories-btn">Our Journey Timeline 📅</a>
+            <a href="memories.html" class="memories-btn">View Our Memories ❤️</a>
+        </div>
+    </div>
+</body>
+</html>
